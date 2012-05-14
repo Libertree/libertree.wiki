@@ -1,1 +1,1 @@
-Welcome to the libertree wiki!
+The chat channel for Libertree is #libertree on the Freenode IRC network.  If you do not have an IRC client, you can join with your browser [here](http://webchat.freenode.net/?channels=libertree).
