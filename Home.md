@@ -7,3 +7,7 @@ Please do not report bugs or send feature requests using the github Issues track
 ### Is Libertree based off previous work on other social networks?
 
 Libertree is an effort built entirely from scratch.  While we may be flattering other projects by borrowing or imitating good ideas or concepts, the source code is totally new.
+
+### How do I add others as contacts?
+
+There is no way to add contacts right now, but when features come in which require it (such as chat and private messaging), a concept of a contact list will likely be introduced.
