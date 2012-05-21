@@ -12,7 +12,7 @@ Libertree is an effort built entirely from scratch.  While we may be flattering 
 
 There is no way to add contacts right now, but when features come in which require it (such as chat and private messaging), a concept of a contact list will likely be introduced.
 
-### How can I edit posts (bold, italics, links)?
+### How can I format posts (bold, italics, links)?
 
 You can use [Markdown](https://en.wikipedia.org/wiki/Markdown) to edit your posts. 
 
