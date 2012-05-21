@@ -20,6 +20,6 @@ You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to 
 
 Yes you can use the [Member API](https://github.com/Libertree/libertree-frontend-ramaze/wiki/Member-API).
 
-### How do i set up my own tree (server)?
+### How do i set up my own 'tree' (server)?
 
 Have a look at [Libertree Installation](https://github.com/Libertree/libertree/blob/master/INSTALLATION.md)
