@@ -14,27 +14,8 @@ There is no way to add contacts right now, but when features come in which requi
 
 ### How can I format posts (bold, italics, links)?
 
-You can use [Markdown](https://en.wikipedia.org/wiki/Markdown) to edit your posts. 
-
-Italics: 
->_\*italic text\*_ or *\_italic text\_*
-
-Bold: 
->\*\*__bold text__\*\* or \_\_**bold text**\_\_
-
-Bold +  Italics:
-> ___\*\*\*bold and italic text\*\*\*___
-
-Links: 
->[link text here]\(www.example.org)
-
-Images: 
->![image name]\(www.example.org/image.jpg)
-
-Image + Link:
->[ ![image name]\(www.example.org/image.jpg)] \(www.example.org)
+You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to edit your posts. 
 
 ### Has Libertree got an API
 
 Yes you can use the [Member API](https://github.com/Libertree/libertree-frontend-ramaze/wiki/Member-API).
-
