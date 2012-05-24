@@ -16,10 +16,10 @@ There is no way to add contacts right now, but when features come in which requi
 
 You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to edit your posts. 
 
-### Has Libertree got an API
+### Has Libertree got an API?
 
-Yes you can use the [Member API](https://github.com/Libertree/libertree-frontend-ramaze/wiki/Member-API).
+There is a [member-level API](https://github.com/Libertree/libertree-frontend-ramaze/wiki/Member-API).  Servers can be interacted with using [the Libertree protocol](https://github.com/Libertree/libertree/blob/master/specification.md).
 
-### How do i set up my own 'tree' (server)?
+### How do I set up my own tree (server)?
 
-Have a look at [Libertree Installation](https://github.com/Libertree/libertree/blob/master/INSTALLATION.md)
+Have a look at [Libertree Installation](https://github.com/Libertree/libertree/blob/master/INSTALLATION.md).
