@@ -23,3 +23,7 @@ There is a [member-level API](https://github.com/Libertree/libertree-frontend-ra
 ### How do I set up my own tree (server)?
 
 Have a look at [Libertree Installation](https://github.com/Libertree/libertree/blob/master/INSTALLATION.md).
+
+### Is there a roadmap?
+
+At the moment the [bugtracker](http://issues.libertreeproject.org/) will show you what is planned in the near future.
