@@ -3,6 +3,7 @@
 ! URL
 ! Location
 ! Registration
+! Contact
 |-
 | maple
 | http://maple.libertreeproject.org
@@ -22,6 +23,7 @@
 | ?
 | ruskie+macesen@codemages.net
 |-
+| ...
 | ...
 | ...
 | ...
