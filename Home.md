@@ -27,3 +27,7 @@ Have a look at [Libertree Installation](https://github.com/Libertree/libertree/b
 ### Is there a roadmap?
 
 At the moment the [bugtracker](http://issues.libertreeproject.org/) will show you what is planned in the near future.
+
+### How many trees are there? Where can I get an account?
+
+Have a look at the [List of trees](https://github.com/Libertree/libertree/wiki/trees).
