@@ -9,6 +9,11 @@
 | ?
 | invitation
 |-
+| free-beer
+|http://libertree.free-beer.ch
+| France
+| invitation (olivier@free-beer.ch)
+|-
 | ...
 | ...
 | ...
