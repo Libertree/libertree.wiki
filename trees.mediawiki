@@ -1,0 +1,16 @@
+{| class="wikitable"
+! Name
+! URL
+! Location
+! Registration
+|-
+| maple
+| http://maple.libertreeproject.org
+| ?
+| invitation
+|-
+| ...
+| ...
+| ...
+| ...
+|}
