@@ -26,10 +26,10 @@ Have a look at [Libertree Installation](https://github.com/Libertree/libertree/b
 
 At the moment the [bugtracker](http://issues.libertreeproject.org/) will show you what is planned in the near future.
 
-### How many trees are there? Where can I get an account?
+### How many trees are there?
 
-Have a look at the [List of trees](https://github.com/Libertree/libertree/wiki/trees).
+Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/trees).
 
-### You didn't find the answer you were searching for?
+### My question is not answered here.
 
-Then post your question on Libertree and add a *#question* tag.
+Post your question on Libertree with the #question hashtag, or ask in [#libertree on Freenode](http://webchat.freenode.net/?channels=libertree).
