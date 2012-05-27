@@ -1,0 +1,32 @@
+=== Tips ===
+
+* For the search, enter one or more words or hashtags.
+* Posts having any of the words will be included in the river.
+* Use a minus sign in front of a word to exclude posts with that word. Example: #music -#classical will find * * posts about music, but not classical music.
+* Use the special term :unread to include only posts which you have not read yet.
+* Use the special term :tree to include only posts by members of the same tree as you.
+
+=== Examples ===
+
+{|
+!Query
+!Description
+|-
+|<nowiki>:tree</nowiki>
+|All posts originating from your tree
+|-
+|<nowiki>:forest</nowiki>
+|All posts transmitted to your tree from every other tree in the forest, plus posts from your tree
+|-
+|<nowiki>:unread #knitting</nowiki>
+|Posts tagged with #knitting which you have not read yet
+|-
+|<nowiki>#funny -#cats -#lolcats</nowiki>
+|Posts tagged #funny, but not including posts about cats
+|-
+|environment
+|Posts that mention the environment, even if they were not hashtagged with #environment. This would also include posts about environmentalism and environmentalists.
+|-
+|<nowiki>:tree #bug #feature</nowiki>
+|Bug reports and feature requests made by your treemates
+|}
