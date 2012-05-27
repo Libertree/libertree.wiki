@@ -33,3 +33,7 @@ Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/t
 ### My question is not answered here.
 
 Post your question on Libertree with the #question hashtag, or ask in [#libertree on Freenode](http://webchat.freenode.net/?channels=libertree).
+
+### How can I contribute?
+
+If you are a developer, sysadmin, graphic artist or a member of libertree and want to contribute [read this wiki-page](https://github.com/Libertree/libertree/wiki/Contributing) for more information.
