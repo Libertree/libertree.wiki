@@ -10,9 +10,17 @@ There currently is no way to do this with Libertree. We plan to work on interope
 
 There is no way to add contacts right now, but when features come in which require it (such as chat and private messaging), a concept of a contact list will likely be introduced.
 
+### What's a river, a tree, a forest?
+
+Have a look at the Libertree [glossary](https://github.com/Libertree/libertree/blob/master/glossary.md).
+
 ### How can I format posts (bold, italics, links)?
 
 You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to edit your posts. 
+
+### How can i control what appears in my river?
+
+See how to [manage my river](https://github.com/Libertree/libertree/wiki/manage-rivers).
 
 ### Has Libertree got an API?
 
@@ -30,10 +38,11 @@ At the moment the [bugtracker](http://issues.libertreeproject.org/) will show yo
 
 Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/trees).
 
+### How can I contribute?
+
+If you are a developer, sysadmin, graphic artist or a member of libertree and want to contribute [read this wiki-page](https://github.com/Libertree/libertree/wiki/Contributing) for more information.
+
 ### My question is not answered here.
 
 Post your question on Libertree with the #question hashtag, or ask in [#libertree on Freenode](http://webchat.freenode.net/?channels=libertree).
 
-### How can I contribute?
-
-If you are a developer, sysadmin, graphic artist or a member of libertree and want to contribute [read this wiki-page](https://github.com/Libertree/libertree/wiki/Contributing) for more information.
