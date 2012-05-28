@@ -46,7 +46,7 @@ See the [[Contributing]] wiki page.
 
 Grab [application.css](https://github.com/Libertree/libertree-frontend-ramaze/blob/master/scss/application.scss) from the server then go into settings and copy paste and modify what you want (just the interesting parts, not the whole CSS-file)
 
-Check out and play with the [CustomCSS_Snippets](https://github.com/Libertree/libertree/wiki/trees) to get an impression what you can change with CustomCSS - modifications.
+Check out and play with the [CustomCSS_Snippets](https://github.com/Libertree/libertree/wiki/customCSS-Snippets) to get an impression what you can change with CustomCSS - modifications.
 
 ### My question is not answered here.
 
