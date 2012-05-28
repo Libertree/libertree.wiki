@@ -42,7 +42,10 @@ Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/t
 
 See the [[Contributing]] wiki page.
 
+### Is there a guide or reference on how to create custom CSS for my Libertree account?
+
+Grab [application.css](https://github.com/Libertree/libertree-frontend-ramaze/blob/master/scss/application.scss) from the server then go into settings and copy paste and modify what you want.
+
 ### My question is not answered here.
 
 Post your question on Libertree with the #question hashtag, or ask in [#libertree on Freenode](http://webchat.freenode.net/?channels=libertree).
-
