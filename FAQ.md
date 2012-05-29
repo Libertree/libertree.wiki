@@ -12,7 +12,7 @@ There is no way to add contacts right now, but when features come in which requi
 
 ### What's a river, a tree, a forest?
 
-Have a look at the Libertree [glossary](https://github.com/Libertree/libertree/blob/master/glossary.md).
+Have a look at the Libertree [[Glossary]].
 
 ### How can I format posts (bold, italics, links)?
 
