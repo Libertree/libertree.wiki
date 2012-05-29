@@ -20,7 +20,7 @@ You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to 
 
 ### How can I control what appears in my river(s)?
 
-See how to [manage my river](https://github.com/Libertree/libertree/wiki/manage-rivers).
+See how to [manage my rivers](https://github.com/Libertree/libertree/wiki/manage-rivers).
 
 ### Does Libertree have an API?
 
