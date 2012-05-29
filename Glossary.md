@@ -1,17 +1,21 @@
-# Glossary and Wording
+## Tree
 
-## forest
+Libertree servers are trees.
 
-all connected libertree-servers (see trees) that communicate and share posts/comments/images with each other.
+## Forest
 
-## river
+A network for Libertree servers is a forest.
 
-your stream of posts, selected by hashtags (e.g #libertree, #bug, #bunny ) or as stream from your hometree or the whole forest. 
+## Arborista
 
+An administrator of a Libertree server is an arborista.  "Arbo" for short.
 
+## Member
 
-## tree
+Someone involved with Libertree at any level, whether someone with an account
+at a tree, a developer, a designer or an arborista.  Anyone who is a part of
+the Libertree community.
 
-a single server within the libertree-network (see forest). for a list of available trees [see this list of trees](https://github.com/Libertree/libertree/wiki/trees).
+## River
 
-a tree might also be operated standalone, as a base for a closed circle of members.
+A river brings posts of interest to a member.
