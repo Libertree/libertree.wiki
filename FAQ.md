@@ -10,7 +10,7 @@ There currently is no way to do this with Libertree. We plan to work on interope
 
 There is no way to add contacts right now, but when features come in which require it (such as chat and private messaging), a concept of a contact list will likely be introduced.
 
-### What's a river, a tree, a forest?
+### What is a river, a tree, a forest?
 
 Have a look at the Libertree [[Glossary]].
 
@@ -18,7 +18,7 @@ Have a look at the Libertree [[Glossary]].
 
 You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to edit your posts. 
 
-### How can I control what appears in my river?
+### How can I control what appears in my river(s)?
 
 See how to [manage my river](https://github.com/Libertree/libertree/wiki/manage-rivers).
 
