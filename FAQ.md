@@ -22,6 +22,10 @@ You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to 
 
 See how to [manage my rivers](https://github.com/Libertree/libertree/wiki/manage-rivers).
 
+### What are the different ways I can search?
+
+See [how to search](https://github.com/Libertree/libertree/wiki/_new?wiki[name]=How%20to%20Search) and learn how to do a simple or an advanced search. 
+
 ### Does Libertree have an API?
 
 There is a [member-level API](https://github.com/Libertree/libertree-frontend-ramaze/wiki/Member-API).  Servers can be interacted with using [the Libertree protocol](https://github.com/Libertree/libertree/blob/master/specification.md).
