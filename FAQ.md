@@ -18,11 +18,11 @@ Have a look at the Libertree [[Glossary]].
 
 You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to edit your posts. 
 
-### How can i control what appears in my river?
+### How can I control what appears in my river?
 
 See how to [manage my river](https://github.com/Libertree/libertree/wiki/manage-rivers).
 
-### Has Libertree got an API?
+### Does Libertree have an API?
 
 There is a [member-level API](https://github.com/Libertree/libertree-frontend-ramaze/wiki/Member-API).  Servers can be interacted with using [the Libertree protocol](https://github.com/Libertree/libertree/blob/master/specification.md).
 
