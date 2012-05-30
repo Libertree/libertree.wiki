@@ -18,4 +18,4 @@ the Libertree community.
 
 ## River
 
-A river brings posts of interest to a member.
+A river brings posts of interest to a member. See this [Howto manage rivers](https://github.com/Libertree/libertree/wiki/Manage-rivers) if you want to know more. 
