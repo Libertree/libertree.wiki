@@ -52,6 +52,18 @@ Grab [application.css](https://github.com/Libertree/libertree-frontend-ramaze/bl
 
 Check out and play with the [CustomCSS_Snippets](https://github.com/Libertree/libertree/wiki/customCSS-Snippets) to get an impression what you can change with CustomCSS - modifications.
 
+### When does a post changes its status from "unread" to "read"
+
+Any of the following will change a post to “read” status:
+
+- visiting the post's URL (single post view)
+- expanding the post excerpt on the home page
+- Like-ing a post
+- clicking “mark read” or “mark post read”
+
+[source](http://maple.libertreeproject.org/posts/show/714)
+
+
 ### My question is not answered here.
 
 Post your question on Libertree with the #question hashtag, or ask in [#libertree on Freenode](http://webchat.freenode.net/?channels=libertree).
