@@ -61,6 +61,9 @@ Any of the following will change a post to “read” status:
 - Like-ing a post
 - clicking “mark read” or “mark post read”
 
+when a post receives new comments it changes its status fro "read" to "unread" again.
+
+
 [source](http://maple.libertreeproject.org/posts/show/714)
 
 
