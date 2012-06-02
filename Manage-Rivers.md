@@ -1,6 +1,6 @@
 ### Beginner Rivers
 
-When a member first joins, there are three beginner rivers: unread posts from the forest, posts from my tree, and posts from the forest. If one or more of these default rivers are deleted, they can be restored on the "new river" page. These three rivers can also be edited (see below). 
+When a member first joins, there are three beginner rivers: unread posts from the forest, posts from my tree, and posts from the forest. If one or more of these default rivers are deleted, they can be restored on the "new river" page. These three rivers can also be edited.
 
 ### Home River
 
