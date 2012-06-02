@@ -1,8 +1,6 @@
 ### Beginner Rivers
 
-When a member first joins, there are three beginner rivers: unread posts from the forest, posts from my tree, and posts from the forest. Posts from the forest contain all posts from members of Libertree, including those on other trees. Post from my tree contain posts only from members of your tree. Unread posts from the forest contains any posts from the forest that a member has not liked, commented on, nor marked as read. 
-
-If one or more of these default rivers are deleted, they can be restored on the "new river" page. These three rivers can also be edited (see below). 
+When a member first joins, there are three beginner rivers: unread posts from the forest, posts from my tree, and posts from the forest. If one or more of these default rivers are deleted, they can be restored on the "new river" page. These three rivers can also be edited (see below). 
 
 ### Home River
 
