@@ -3,4 +3,5 @@ The chat channel for Libertree is #libertree on the Freenode IRC network.  If yo
 Please do not report bugs or send feature requests using the github Issues tracker.  Please send your feedback using Libertree itself.
 
 * [[FAQ]]
+* [[Glossary]]
 * [[Contributing]]
