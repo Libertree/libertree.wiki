@@ -2,7 +2,7 @@
 
 Libertree is an effort built entirely from scratch.  While we may be flattering other projects by borrowing or imitating good ideas or concepts, the source code is totally new.
 
-### How can I connect to people on other social networks?
+### Can I connect to people on other social networks?
 
 There currently is no way to do this with Libertree. We plan to work on interoperating with Friendica once the Libertree protocol has been tested sufficiently. As our protocol is designed to be minimalist, communication with other free networking protocols is generally possible through translators that convert incoming and outgoing messages.
 
