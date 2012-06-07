@@ -1,6 +1,22 @@
+## General
+
 ### Is Libertree based off previous work on other social networks?
 
 Libertree is an effort built entirely from scratch.  While we may be flattering other projects by borrowing or imitating good ideas or concepts, the source code is totally new.
+
+### What is a river, a tree, a forest?
+
+Have a look at the Libertree [[Glossary]].
+
+### Is there a roadmap?
+
+At the moment the [bugtracker](http://issues.libertreeproject.org/) will show you what is planned in the near future.
+
+### How many trees are there?
+
+Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/trees).
+
+## Usage
 
 ### Can I connect to people on other social networks?
 
@@ -9,10 +25,6 @@ There currently is no way to do this with Libertree. We plan to work on interope
 ### How do I add others as contacts?
 
 There is no way to add contacts right now, but when features come in which require it (such as chat and private messaging), a concept of a contact list will likely be introduced.
-
-### What is a river, a tree, a forest?
-
-Have a look at the Libertree [[Glossary]].
 
 ### How can I format posts (bold, italics, links)?
 
@@ -25,26 +37,6 @@ See how to [manage my rivers](https://github.com/Libertree/libertree/wiki/manage
 ### What are the different ways I can search?
 
 See [how to search](https://github.com/Libertree/libertree/wiki/_new?wiki[name]=How%20to%20Search) and learn how to do a simple or an advanced search. 
-
-### Does Libertree have an API?
-
-There is a [member-level API](https://github.com/Libertree/libertree-frontend-ramaze/wiki/Member-API).  Servers can be interacted with using [the Libertree protocol](https://github.com/Libertree/libertree/blob/master/specification.md).
-
-### How do I set up my own tree (server)?
-
-Have a look at [Libertree Installation](https://github.com/Libertree/libertree/blob/master/INSTALLATION.md).
-
-### Is there a roadmap?
-
-At the moment the [bugtracker](http://issues.libertreeproject.org/) will show you what is planned in the near future.
-
-### How many trees are there?
-
-Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/trees).
-
-### How can I contribute?
-
-See the [[Contributing]] wiki page.
 
 ### Is there a guide or reference on how to create custom CSS for my Libertree account?
 
@@ -63,9 +55,21 @@ Any of the following will change a post to “read” status:
 
 when a post receives new comments or gets edited by the author it changes its status fro "read" to "unread" again.
 
+## Technical
 
-[source](http://maple.libertreeproject.org/posts/show/714)
+### Does Libertree have an API?
 
+There is a [member-level API](https://github.com/Libertree/libertree-frontend-ramaze/wiki/Member-API).  Servers can be interacted with using [the Libertree protocol](https://github.com/Libertree/libertree/blob/master/specification.md).
+
+### How do I set up my own tree (server)?
+
+Have a look at [Libertree Installation](https://github.com/Libertree/libertree/blob/master/INSTALLATION.md).
+
+### How can I contribute?
+
+See the [[Contributing]] wiki page.
+
+----------
 
 ### My question is not answered here.
 
