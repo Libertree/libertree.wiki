@@ -10,7 +10,7 @@ Have a look at the Libertree [[Glossary]].
 
 ### Is there a roadmap?
 
-At the moment the [bugtracker](http://issues.libertreeproject.org/) will show you what is planned in the near future.
+At the moment the [bugtracker](http://issues.libertreeproject.org/) will show you what is planned in the near future.  A crude roadmap can be seen [here](http://libertreeproject.org/roadmap/).
 
 ### How many trees are there?
 
