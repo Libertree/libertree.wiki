@@ -8,5 +8,10 @@ So, in social networking terms, I don't care to see one huge Libertree tree[1] h
 
 This is my vision for Libertree. Not to grow big, but to grow broad.
 
-[1]: A Libertree server is called a tree.
-[2]: A tree administrator is called an arborista.
+Pistos
+
+
+
+*[1]: A Libertree server is called a tree.*
+
+*[2]: A tree administrator is called an arborista.*
