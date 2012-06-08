@@ -55,6 +55,12 @@ Any of the following will change a post to “read” status:
 
 when a post receives new comments or gets edited by the author it changes its status fro "read" to "unread" again.
 
+## Suggestions & Requests
+
+### Can you make these/some/all links open in a new tab/window?
+
+Use Shift-click, Ctrl-Shift-click or middle click to open in a new tab or window.  If we force links to do this, members won't have a way not to do it.  Right now, they have a choice.
+
 ## Technical
 
 ### Does Libertree have an API?
