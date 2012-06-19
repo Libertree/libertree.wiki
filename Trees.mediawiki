@@ -1,3 +1,5 @@
+The following trees are accepting new members (via invitation).  Arboristas: Feel free to add your tree here if your tree is open for new members.
+
 {| class="wikitable"
 ! Name
 ! URL
@@ -10,22 +12,4 @@
 | United States
 | invitation
 | libertree.pistos(@)purepistos.net
-|-
-| oak
-| http://oak.elephly.net
-| France
-| invitation
-| libertree@elephly.net (rekado)
-|-
-| free-beer
-| http://libertree.free-beer.ch
-| France
-| invitation
-| olivier@free-beer.ch
-|-
-| macesen
-| http://macesen.codemages.net:8088
-| Slovenia
-| invitation
-| ruskie+macesen@codemages.net
 |}
