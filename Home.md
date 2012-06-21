@@ -5,3 +5,4 @@ Please do not report bugs or send feature requests using the github Issues track
 * [[FAQ]]
 * [[Glossary]]
 * [[Contributing]]
+* [Philosophy](https://github.com/Libertree/libertree/blob/master/philosophy.md)
