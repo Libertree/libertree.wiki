@@ -1,15 +1,11 @@
 The following trees are accepting new members (via invitation).  Arboristas: Feel free to add your tree here if your tree is open for new members.
 
 {| class="wikitable"
-! Name
 ! URL
-! Location
-! Registration
-! Contact
+! Server Location
+! Request invitation from
 |-
-| maple
 | http://maple.libertreeproject.org
 | United States
-| invitation
 | libertree.pistos(@)purepistos.net
 |}
