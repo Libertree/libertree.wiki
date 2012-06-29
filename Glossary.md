@@ -4,7 +4,7 @@ Libertree servers are trees.
 
 ## Forest
 
-A network of Libertree servers is a forest.
+A forest is a network of trees.
 
 ## Arborista
 
