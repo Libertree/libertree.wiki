@@ -32,7 +32,7 @@ You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to 
 
 ### How can I control what appears in my river(s)?
 
-See how to [manage my rivers](https://github.com/Libertree/libertree/wiki/manage-rivers).
+Read up on [how to manage your rivers](https://github.com/Libertree/libertree/wiki/manage-rivers).
 
 ### What are the different ways I can search?
 
@@ -53,13 +53,13 @@ Any of the following will change a post to “read” status:
 - Like-ing a post
 - clicking “mark read” or “mark post read”
 
-when a post receives new comments or gets edited by the author it changes its status fro "read" to "unread" again.
+when a post receives new comments or gets edited by the author it changes its status from "read" to "unread" again.
 
 ## Suggestions & Requests
 
 ### Can you make these/some/all links open in a new tab/window?
 
-Use Shift-click, Ctrl-Shift-click or middle click to open in a new tab or window.  If we force links to do this, members won't have a way not to do it.  Right now, they have a choice.
+Use Shift-click, Ctrl-Shift-click or scroll-wheel-click to open in a new tab or window.  If we force links to do this, members won't have a way not to do it.  Right now, they have a choice.
 
 ## Technical
 
