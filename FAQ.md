@@ -30,10 +30,6 @@ You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to 
 
 Read up on [how to manage your rivers](https://github.com/Libertree/libertree/wiki/manage-rivers).
 
-### What are the different ways I can search?
-
-See [how to search](https://github.com/Libertree/libertree/wiki/_new?wiki[name]=How%20to%20Search) and learn how to do a simple or an advanced search. 
-
 ### Is there a guide or reference on how to create custom CSS for my Libertree account?
 
 Grab [application.css](https://github.com/Libertree/libertree-frontend-ramaze/blob/master/scss/application.scss) from the server then go into settings and copy paste and modify what you want (just the interesting parts, not the whole CSS-file)
