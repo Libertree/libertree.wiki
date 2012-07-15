@@ -22,10 +22,6 @@ Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/t
 
 There currently is no way to do this with Libertree. We plan to work on interoperating with Friendica once the Libertree protocol has been tested sufficiently. As our protocol is designed to be minimalist, communication with other free networking protocols is generally possible through translators that convert incoming and outgoing messages.  Read more about how this fits into the greater vision of Libertree at "[Libertree and other social networks](https://github.com/Libertree/libertree/blob/master/philosophy.md#libertree-and-other-social-networks)".
 
-### How do I add others as contacts?
-
-There is no way to add contacts right now, but when features come in which require it (such as chat and private messaging), a concept of a contact list will likely be introduced.
-
 ### How can I format posts (bold, italics, links)?
 
 You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to edit your posts. 
