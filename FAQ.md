@@ -20,7 +20,7 @@ Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/t
 
 ### Can I connect to people on other social networks?
 
-There currently is no way to do this with Libertree. We plan to work on interoperating with Friendica once the Libertree protocol has been tested sufficiently. As our protocol is designed to be minimalist, communication with other free networking protocols is generally possible through translators that convert incoming and outgoing messages.  Read more about how this fits into the greater vision of Libertree at "[[Libertree and other social networks]]".
+There currently is no way to do this with Libertree. We plan to work on interoperating with Friendica once the Libertree protocol has been tested sufficiently. As our protocol is designed to be minimalist, communication with other free networking protocols is generally possible through translators that convert incoming and outgoing messages.  Read more about how this fits into the greater vision of Libertree at "[Libertree and other social networks](https://github.com/Libertree/libertree/blob/master/philosophy.md#libertree-and-other-social-networks)".
 
 ### How do I add others as contacts?
 
