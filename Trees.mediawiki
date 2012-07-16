@@ -9,7 +9,7 @@ The following trees are accepting new members (via invitation).  Arboristas: Fee
 | United States
 | libertree.pistos(@)purepistos.net
 |-
-| http://macesen.codemages.net:8088
+| https://macesen.codemages.net
 | Slovenia
 | ruskie+macesen@codemages.net
 |-
