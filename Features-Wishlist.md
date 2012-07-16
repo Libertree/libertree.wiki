@@ -5,6 +5,9 @@
 5. Profile photo.
 6. <s>Markdown injection toolbar over relevant textareas.</s>
 7. <s>Hide post.</s> 
-8. Direct messaging. 
+8. <s>Direct messaging.</s>
 9. <s>Friendly URLs to access member profiles.</s> 
+10. <s>Chat</s>
+11. <s>Contact lists.</s>
+
 
