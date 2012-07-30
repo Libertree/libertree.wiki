@@ -32,6 +32,7 @@ There are many ways you can help Libertree, or contribute to its growth and deve
 
 ### Members
 
+* Help translate Libertree into other languages.  Just create an account on [Transifex](https://www.transifex.com/), and visit [Libertree's page on Transifex](https://www.transifex.com/projects/p/libertree/) to get started.
 * Get acquainted with the more important URLs and facts about Libertree, and answer common questions whenever you see people ask them.
 * Report issues on Libertree as you encounter them, preferably with steps to reproduce the problem.
 * Use Libertree regularly.
