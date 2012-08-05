@@ -51,7 +51,7 @@ when a post receives new comments or gets edited by the author it changes its st
 
 ### Can you make these/some/all links open in a new tab/window?
 
-Use Shift-click, Ctrl-Shift-click or scroll-wheel-click to open in a new tab or window.  If we force links to do this, members won't have a way not to do it.  Right now, they have a choice.
+Use Shift-click, Ctrl-Shift-click, ⌘-click or scroll-wheel-click to open in a new tab or window.  If we force links to do this, members won't have a way not to do it.  Right now, they have a choice.
 
 ## Technical
 
