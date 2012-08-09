@@ -36,7 +36,7 @@ Grab [application.css](https://github.com/Libertree/libertree-frontend-ramaze/bl
 
 Check out and play with the [CustomCSS_Snippets](https://github.com/Libertree/libertree/wiki/customCSS-Snippets) to get an impression what you can change with CustomCSS - modifications.
 
-### When does a post changes its status from "unread" to "read"
+### When does a post changes its status to "read" or "unread"?
 
 Any of the following will change a post to “read” status:
 
@@ -45,7 +45,11 @@ Any of the following will change a post to “read” status:
 - Like-ing a post
 - clicking “mark read” or “mark post read”
 
-when a post receives new comments or gets edited by the author it changes its status from "read" to "unread" again.
+A read post will change back to unread when any of the following happens:
+
+* the post receives new comments
+* the author edits the post
+* "mark post unread" is clicked
 
 ## Suggestions & Requests
 
