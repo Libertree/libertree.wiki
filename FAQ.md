@@ -34,7 +34,7 @@ Read up on [how to manage your rivers](https://github.com/Libertree/libertree/wi
 
 Grab [application.css](https://github.com/Libertree/libertree-frontend-ramaze/blob/master/scss/application.scss) from the server then go into settings and copy paste and modify what you want (just the interesting parts, not the whole CSS-file)
 
-Check out and play with the [CustomCSS_Snippets](https://github.com/Libertree/libertree/wiki/custom-CSS-Snippets) to get an impression what you can change with CustomCSS - modifications.
+Check out and play with the [Custom CSS_Snippets](https://github.com/Libertree/libertree/wiki/custom-CSS-Snippets) to get an impression what you can change with Custom CSS - modifications.
 
 ### When does a post changes its status to "read" or "unread"?
 
