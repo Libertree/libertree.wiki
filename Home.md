@@ -6,3 +6,4 @@ Please do not report bugs or send feature requests using the github Issues track
 * [[Glossary]]
 * [[Contributing]]
 * [Philosophy](https://github.com/Libertree/libertree/blob/master/philosophy.md)
+* [[Example Monit Config]]
