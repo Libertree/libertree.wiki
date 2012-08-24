@@ -1,3 +1,5 @@
+This is a collection of ideas for an interactive tutorial that should be displayed after signing up on any tree.
+
 # Goals / constraints / rules
 
 - **interactive** --- Don't explain; show!
