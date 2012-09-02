@@ -10,7 +10,7 @@ XMPP <===  | XMPP Server |        |       Libertree       |
                                                                  Frontend
 ~~~
 
-Libertree server components address Libertree messages to other server components. The XMPP server automatically routes Libertree messages to the server component where they are processed.
+Libertree server components address Libertree messages to other server components. The XMPP server automatically routes Libertree messages to the server component where they are processed. (More in [XEP-0114](http://xmpp.org/extensions/xep-0114.html).)
 
 ## Goals
 
