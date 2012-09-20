@@ -14,7 +14,11 @@ At the moment the [bugtracker](http://issues.libertreeproject.org/) will show yo
 
 ### How many trees are there?
 
-Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/trees).
+Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/trees).  Note that this is only the trees known to publicly accepting new members.
+
+### How many people are using Libertree?
+
+It is possible for arboristas to get a fairly accurate estimate of this number, but it is considered somewhat private information, so it is not published.  The first forest sees maybe 20 to 40 posts per day (in September 2012).
 
 ## Usage
 
