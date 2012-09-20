@@ -18,7 +18,7 @@ Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/t
 
 ### How many people are using Libertree?
 
-It is possible for arboristas to get a fairly accurate estimate of this number, but it is considered somewhat private information, so it is not published.  The first forest sees maybe 20 to 40 posts per day (in September 2012).
+It is possible for arboristas to get a fairly accurate estimate of this number, but it is considered somewhat private information, so it is not published.  The first forest sees maybe 30 to 65 posts per day (in September 2012).
 
 ## Usage
 
