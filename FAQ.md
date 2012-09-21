@@ -30,6 +30,10 @@ There currently is no way to do this with Libertree. We plan to work on interope
 
 You can use [Markdown](https://github.com/Libertree/libertree/wiki/Markdown) to edit your posts. 
 
+### How do filter out posts in languages I don't understand?
+
+See [[Filtering Languages with Rivers]].
+
 ### How can I control what appears in my river(s)?
 
 Read up on [how to manage your rivers](https://github.com/Libertree/libertree/wiki/manage-rivers).
