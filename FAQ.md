@@ -4,7 +4,7 @@
 
 Libertree is an effort built entirely from scratch.  While we may be flattering other projects by borrowing or imitating good ideas or concepts, the source code is totally new.
 
-### What is a river, a tree, a forest?
+### What is a river, a tree, a forest, a pool, a spring?
 
 Have a look at the Libertree [[Glossary]].
 
@@ -19,6 +19,10 @@ Have a look at [the list of trees](https://github.com/Libertree/libertree/wiki/t
 ### How many people are using Libertree?
 
 It is possible for arboristas to get a fairly accurate estimate of this number, but it is considered somewhat private information, so it is not published.  The first forest sees maybe 30 to 65 posts per day (in September 2012).
+
+### Why is [browser plugin] telling me about [Google Analytics / some other tracking]?
+
+The official Libertree software does not have any tracking in it.  Instances of tracking can almost always be attributed to images or multimedia that have been embedded in posts by members.  The most likely source for Google Analytics is youtube videos.  To cut this source of GA from your Libertree experience, disable automatic embedding in your account settings.
 
 ## Usage
 
