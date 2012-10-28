@@ -19,3 +19,11 @@ the Libertree community.
 ## River
 
 A river brings posts of interest to a member. See this [Howto manage rivers](https://github.com/Libertree/libertree/wiki/Manage-rivers) if you want to know more. 
+
+## Pool
+
+Pools are a feature with which you collect or categorize posts for future reference.
+
+## Spring
+
+A spring is a pool whose contents are made public.  Other members can follow the contents of a spring.  (Note that this does not mean that limited-visibility posts have their visibility changed or increased.)
