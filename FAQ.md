@@ -69,6 +69,10 @@ A read post will change back to unread when any of the following happens:
 
 Use Shift-click, Ctrl-Shift-click, ⌘-click or scroll-wheel-click to open in a new tab or window.  If we force links to do this, members won't have a way not to do it.  Right now, they have a choice.
 
+### Can you put in a way to quote all of a post/comment/DM?
+
+The absence of this is a feature.  (Think signal to noise ratio.)  If you desperately want this, ask a non-core developer to write a browser plugin, or such.
+
 ## Technical
 
 ### Does Libertree have an API?
