@@ -16,4 +16,8 @@ The following trees are accepting new members (via invitation).  Arboristas: Fee
 | http://oak.elephly.net
 | France (gandi.net)
 | libertree@elephly.net
+|-
+| http://cypress.c0unt.org
+| Germany
+| invite[(@)]c0unt.org
 |}
