@@ -48,7 +48,7 @@ Grab [application.css](https://github.com/Libertree/libertree-frontend-ramaze/bl
 
 Check out and play with the [Custom CSS_Snippets](https://github.com/Libertree/libertree/wiki/custom-CSS-Snippets) to get an impression what you can change with Custom CSS - modifications.
 
-### When does a post changes its status to "read" or "unread"?
+### When does a post change its status to "read" or "unread"?
 
 Any of the following will change a post to “read” status:
 
