@@ -17,4 +17,11 @@
   * write access: set to one of:
     * anyone can write
     * only members can write
+  * revoked group membership should result in the loss of access to any group posts
 ```
+
+### Interface
+
+- separate river view from group view
+- on the separate group view *only* group posts (+ comments) are displayed
+- add groups to the sidebar
