@@ -13,7 +13,7 @@ The following trees are accepting new members (via invitation).  Arboristas: Fee
 | Slovenia
 | ruskie+macesen@codemages.net
 |-
-| http://oak.elephly.net
+| https://oak.elephly.net
 | Iceland (EDIS)
 | libertree@elephly.net
 |}
