@@ -14,3 +14,4 @@ Please do not report bugs or send feature requests using the github Issues track
 | Domain          | SHA1 fingerprint                                            |
 |-----------------|-------------------------------------------------------------|
 | oak.elephly.net | 5E:2F:6A:70:0C:92:C1:AA:E2:4E:07:6E:C6:3E:9F:BE:67:A4:DF:9C |
+| maple.libertreeproject.org | 17:2C:80:00:DC:F6:50:D3:FB:F5:92:C3:64:DA:E4:70:8F:32:90:A2 |
