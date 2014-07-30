@@ -11,3 +11,6 @@ Please do not report bugs or send feature requests using the github Issues track
 
 ### HTTPS server fingerprints for known trees
 
+| Domain          | SHA1 fingerprint                                            |
+|-----------------|-------------------------------------------------------------|
+| oak.elephly.net | 5E:2F:6A:70:0C:92:C1:AA:E2:4E:07:6E:C6:3E:9F:BE:67:A4:DF:9C |
