@@ -9,5 +9,5 @@ Please do not report bugs or send feature requests using the github Issues track
 * [[Example Monit Config]]
 * [[Filtering Languages with Rivers]]
 
-## HTTPS server fingerprints for known trees
+### HTTPS server fingerprints for known trees
 
