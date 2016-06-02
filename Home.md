@@ -15,5 +15,4 @@ To check server fingerprints, click on the security "lock" icon in the browser t
 
 | Domain          | SHA1 fingerprint                                            |
 |-----------------|-------------------------------------------------------------|
-| oak.elephly.net | 5E:2F:6A:70:0C:92:C1:AA:E2:4E:07:6E:C6:3E:9F:BE:67:A4:DF:9C |
-| maple.libertreeproject.org | 17:2C:80:00:DC:F6:50:D3:FB:F5:92:C3:64:DA:E4:70:8F:32:90:A2 |
+| maple.libertree.org | 81 49 80 58 70 D2 95 36 48 EE 52 DD D9 B2 3C 65 F5 AA CC 80 |
