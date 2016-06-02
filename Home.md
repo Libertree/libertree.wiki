@@ -13,6 +13,6 @@ Please do not report bugs or send feature requests using the github Issues track
 
 To check server fingerprints, click on the security "lock" icon in the browser tab of the Libertree server you are a member of.
 
-| Domain              | SHA1 fingerprint                                            |
-|---------------------|-------------------------------------------------------------|
-| maple.libertree.org | 81:49:80:58:70:D2:95:36:48:EE:52:DD:D9:B2:3C:65:F5:AA:CC:80 |
+| Domain                      | SHA1 fingerprint                                            |
+|-----------------------------|-------------------------------------------------------------|
+| https://maple.libertree.org | 81:49:80:58:70:D2:95:36:48:EE:52:DD:D9:B2:3C:65:F5:AA:CC:80 |
